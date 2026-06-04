@@ -1,0 +1,88 @@
+/* Asosiy konteyner */
+.homework-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  padding: 40px 60px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 20px auto;
+    background-image: url(../assets/png/bg.png);
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* Chap taraf (matnlar uchun) */
+.content-side {
+  flex: 1;
+  padding-right: 20px;
+  text-align: left;
+}
+
+/* Katta sarlavha */
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #111111;
+  margin: 0 0 10px 0;
+}
+
+/* Kichik matn */
+.subtitle {
+  font-size: 18px;
+  color: #555555;
+  margin: 0 0 25px 0;
+}
+
+/* Yashil tugma */
+.btn-get-help {
+  background-color: #00bfa5;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* Tugma ustiga sichqoncha kelganda */
+.btn-get-help:hover {
+  background-color: #009688;
+}
+
+/* O'ng taraf (rasm uchun) */
+.image-side {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Rasm dizayni */
+.image-side img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* Telefonlar uchun moslashtirish (Responsive) */
+@media (max-width: 768px) {
+  .homework-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  
+  .content-side {
+    padding-right: 0;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+ 
+}
