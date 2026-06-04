@@ -1,0 +1,104 @@
+.bannercontainer{
+    width: 90%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../../assets/banner.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 20px 30px;
+    font-family: sans-serif;
+}
+
+.banner{
+   width: 60%;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.banner h1{
+    font-size: 48px;
+}
+
+.banner p{
+    font-size: 20px;
+}
+
+.banner button{
+    width: 15%;
+    padding: 15px 10px;
+    border: none;
+    background-color: #00C471;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .bannercontainer{
+        height: 360px;
+        background-position: center;
+    }
+    .banner{
+        width: 70%;
+        gap: 16px;
+    }
+    .banner h1{
+        font-size: 40px;
+    }
+    .banner p{
+        font-size: 18px;
+    }
+    .banner button{
+        width: 20%;
+        padding: 12px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .bannercontainer{
+        height: 320px;
+        margin: 16px 12px;
+        background-position: center center;
+    }
+    .banner{
+        width: 85%;
+        gap: 12px;
+        align-items: center;
+    }
+    .banner h1{
+        font-size: 28px;
+        text-align: center;
+    }
+    .banner p{
+        font-size: 16px;
+        text-align: center;
+    }
+    .banner button{
+        width: 40%;
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bannercontainer{
+        height: 260px;
+        margin: 12px 8px;
+    }
+    .banner{
+        width: 95%;
+        gap: 10px;
+    }
+    .banner h1{
+        font-size: 22px;
+    }
+    .banner p{
+        font-size: 14px;
+    }
+    .banner button{
+        width: 60%;
+        padding: 10px 6px;
+    }
+}
